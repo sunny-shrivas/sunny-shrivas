@@ -7,7 +7,7 @@
 
 Building intelligent systems that turn complex workflows into reliable outcomes.
 
-**Building [SUNIST.AI](https://github.com/sunny-shrivas) · An AI-first product ecosystem**
+**Founder of [SUNIST.AI](https://github.com/sunny-shrivas) · An AI-first product ecosystem**
 
 [![Profile Views](https://komarev.com/ghpvc/?username=sunny-shrivas&style=flat-square&color=00D9FF&label=PROFILE+VIEWS)](https://github.com/sunny-shrivas)
 [![GitHub followers](https://img.shields.io/github/followers/sunny-shrivas?style=flat-square&color=00D9FF&label=FOLLOWERS)](https://github.com/sunny-shrivas?tab=followers)
@@ -75,7 +75,7 @@ AI Engineer focused on **Generative AI, LLM applications, RAG, and multi-agent s
 
 ## / SUNIST.AI
 
-Building **SUNIST.AI**, an AI-first technology brand focused on creating intelligent products and practical AI systems. The goal is to build a portfolio of useful products across agentic AI, automation, and applied intelligence.
+Building **SUNIST.AI**, an AI-first technology brand focused on creating intelligent products and practical AI systems. The goal is to build a portfolio of useful products across agentic AI, automation, and applied intelligence.\n\n**Founder: [Sunny Shrivas](https://github.com/sunny-shrivas)**
 
 **Product spotlight — [TraceWise AI](https://github.com/sunny-shrivas/TraceWise-AI)**
 
@@ -89,9 +89,9 @@ A SUNIST.AI product. One design change. Complete engineering impact. TraceWise A
 |---|---|
 | [**TraceWise AI — Engineering Change Impact Analyzer**](https://github.com/sunny-shrivas/TraceWise-AI) | **A SUNIST.AI product · 2nd Runner-Up, LTTS Global OpenHack 2026.** Multi-agent platform that analyzes engineering design changes and traces potentially impacted artifacts, teams, and risks using Python, Gemini, Streamlit, and knowledge-graph concepts. |
 | **Field Service Multi-Agent Assistant** | Enterprise knowledge-assistance solution built with Microsoft Copilot Studio. A central orchestrator coordinates specialist agents for technical publications, lessons learned, and technical support knowledge, helping users find relevant service information. Description intentionally excludes internal and confidential details. |
-| [Multi-Account Multi-Agent Orchestrator](https://github.com/sunny-shrivas/multi-account-multi-agent-orchestrator) | Python prototype for coordinating AI workers with dependency-aware scheduling, parallel execution, isolated workspaces, verification gates, retries, and delivery reporting. |
+| [SUNIST Multiagent Orchestrator](https://github.com/sunny-shrivas/sunist-multiagent-orchestrator) | Python prototype for coordinating AI workers with dependency-aware scheduling, parallel execution, isolated workspaces, verification gates, retries, and delivery reporting. |
 | [AI Robot Fleet Coordinator](https://github.com/sunny-shrivas/ai-robot-fleet-coordinator) | CrewAI-based multi-agent simulation for robot mission allocation, navigation planning, battery-aware decisions, and fleet coordination. |
-| [AI Data Analyst Agent](https://github.com/sunny-shrivas/ai-data-analyst-agent) | AI-agent project exploring data analysis workflows. |
+| [SUNIST AI Data Analyst Tool](https://github.com/sunny-shrivas/sunist-ai-data-analyst-tool) | Interactive CSV analysis, data profiling, quality checks, visualizations, and optional AI-powered answers. |\n| [AI Job Agent Mobile](https://github.com/sunny-shrivas/ai-job-agent-mobile) | Mobile-focused AI job discovery and application assistant. |
 
 
 ## / RECOGNITION
