@@ -7,6 +7,8 @@
 
 Building intelligent systems that turn complex workflows into reliable outcomes.
 
+**Building [SUNIST.AI](https://github.com/sunny-shrivas) · An AI-first product ecosystem**
+
 [![Profile Views](https://komarev.com/ghpvc/?username=sunny-shrivas&style=flat-square&color=00D9FF&label=PROFILE+VIEWS)](https://github.com/sunny-shrivas)
 [![GitHub followers](https://img.shields.io/github/followers/sunny-shrivas?style=flat-square&color=00D9FF&label=FOLLOWERS)](https://github.com/sunny-shrivas?tab=followers)
 
@@ -71,11 +73,21 @@ AI Engineer focused on **Generative AI, LLM applications, RAG, and multi-agent s
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-0B1220?style=for-the-badge&logo=llamaindex&logoColor=00D9FF)
 ![Docker](https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=00D9FF)
 
+## / SUNIST.AI
+
+Building **SUNIST.AI**, an AI-first technology brand focused on creating intelligent products and practical AI systems. The goal is to build a portfolio of useful products across agentic AI, automation, and applied intelligence.
+
+**Product spotlight — [TraceWise AI](https://github.com/sunny-shrivas/TraceWise-AI)**
+
+A SUNIST.AI product. One design change. Complete engineering impact. TraceWise AI uses multi-agent workflows and knowledge-graph-based traceability to help analyze engineering change impact.
+
+---
+
 ## /  PROJECTS
 
 | Project | Impact & engineering focus |
 |---|---|
-| **TraceWise AI — Engineering Change Impact Analyzer** | **2nd Runner-Up, LTTS Global OpenHack 2026.** Multi-agent platform that analyzes engineering design changes and traces potentially impacted artifacts, teams, and risks using Python, Gemini, Streamlit, and knowledge-graph concepts. |
+| [**TraceWise AI — Engineering Change Impact Analyzer**](https://github.com/sunny-shrivas/TraceWise-AI) | **A SUNIST.AI product · 2nd Runner-Up, LTTS Global OpenHack 2026.** Multi-agent platform that analyzes engineering design changes and traces potentially impacted artifacts, teams, and risks using Python, Gemini, Streamlit, and knowledge-graph concepts. |
 | **Field Service Multi-Agent Assistant** | Enterprise knowledge-assistance solution built with Microsoft Copilot Studio. A central orchestrator coordinates specialist agents for technical publications, lessons learned, and technical support knowledge, helping users find relevant service information. Description intentionally excludes internal and confidential details. |
 | [Multi-Account Multi-Agent Orchestrator](https://github.com/sunny-shrivas/multi-account-multi-agent-orchestrator) | Python prototype for coordinating AI workers with dependency-aware scheduling, parallel execution, isolated workspaces, verification gates, retries, and delivery reporting. |
 | [AI Robot Fleet Coordinator](https://github.com/sunny-shrivas/ai-robot-fleet-coordinator) | CrewAI-based multi-agent simulation for robot mission allocation, navigation planning, battery-aware decisions, and fleet coordination. |
@@ -102,12 +114,14 @@ Built **TraceWise AI**, an AI-driven engineering design-change impact analysis p
 I'm interested in building useful AI products, collaborating on engineering challenges, and connecting with people working on applied AI.
 
 - **GitHub:** [@sunny-shrivas](https://github.com/sunny-shrivas)
-- **LinkedIn:** [(www.linkedin.com/in/sunny-shrivas-ss5ss0805)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sunny-shrivas-ss5ss0805/)
 
 ---
 
 <div align="center">
 
+<strong>SUNIST.AI</strong><br>
+<sub>INTELLIGENCE. ENGINEERED.</sub><br>
 <sub>ENGINEERED WITH CURIOSITY · BUILT WITH INTENT</sub>
 
 </div>
